@@ -5,7 +5,7 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-11-28T13:07:59.715Z · **Providers:** 4 · **Models:** 203
+**Checked:** 2026-11-28T20:58:46.078Z · **Providers:** 4 · **Models:** 203
 
 ## Category summary
 
@@ -24,7 +24,7 @@
 | Provider | Status | Models | Chat probe |
 |---|---|---|---|
 | llm7 | ok | 85 | skipped |
-| ovhcloud | ok | 23 | ⏳ rate limited (429) — model list verified; chat probe retried next hourly run |
+| ovhcloud | ok | 23 | ❌ upstream timeout |
 | kilo | ok | 12 | ✅ `kilo-auto/free` |
 | anonymous | ok | 110 | skipped |
 
