@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-28T20:58:46.078Z",
+  "checkedAt": "2026-11-29T02:10:42.298Z",
   "providers": [
     {
       "id": "llm7",
@@ -16,10 +16,10 @@
       "models": 23,
       "chat": {
         "model": "Meta-Llama-3_3-70B-Instruct",
-        "status": 0,
-        "verified": false,
+        "status": 200,
+        "verified": true,
         "rateLimited": false,
-        "sample": "upstream timeout"
+        "sample": "{\"id\":\"chatcmpl-8e2fee027f420b26\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
       }
     },
     {
@@ -32,7 +32,7 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"gen-1795899558-slAUZ9Z78kM08aGUNwYA\",\"object\":\"chat.completion\",\"created\":179589955"
+        "sample": "{\"id\":\"gen-1795918245-XzmOoKVK76Icd9YoUQLn\",\"object\":\"chat.completion\",\"created\":179591824"
       }
     },
     {
