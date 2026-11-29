@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T02:10:42.298Z",
+  "checkedAt": "2026-11-29T10:32:18.457Z",
   "providers": [
     {
       "id": "llm7",
@@ -19,7 +19,7 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"chatcmpl-8e2fee027f420b26\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
+        "sample": "{\"id\":\"chatcmpl-9e0bef24cb15f0de\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
       }
     },
     {
@@ -32,7 +32,7 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"gen-1795918245-XzmOoKVK76Icd9YoUQLn\",\"object\":\"chat.completion\",\"created\":179591824"
+        "sample": "{\"id\":\"gen_01M8KDSSJW2EJ02MSQBBY203FB\",\"object\":\"chat.completion\",\"created\":1795948341,\"mo"
       }
     },
     {
