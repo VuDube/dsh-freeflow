@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-11-29T19:21:08.766Z",
+  "checkedAt": "2026-11-30T01:57:51.416Z",
   "providers": [
     {
       "id": "llm7",
       "label": "LLM7.io (free API key required)",
       "status": "ok",
-      "models": 85,
+      "models": 87,
       "chat": null,
       "note": "llm7 now serves only pro/turbo usage-based models; chat needs a free LLM7_API_KEY. Model listing stays open."
     },
@@ -19,7 +19,7 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"chatcmpl-8bfc37ddeda691f9\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
+        "sample": "{\"id\":\"chatcmpl-bfe20be9c4d960f4\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
       }
     },
     {
@@ -32,7 +32,7 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"gen-1795980071-zK7qL5N5EoZaHpNKEBtM\",\"object\":\"chat.completion\",\"created\":179598007"
+        "sample": "{\"id\":\"gen-1796003874-Zbo15Hsqg22NWupQvl0n\",\"object\":\"chat.completion\",\"created\":179600387"
       }
     },
     {
@@ -2550,7 +2550,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 216
+      "rank": 217
     },
     {
       "id": "llm7/mimo-v2.6-pro",
@@ -2562,7 +2562,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 217
+      "rank": 218
     },
     {
       "id": "llm7/minimax-m3",
@@ -2574,7 +2574,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 219
+      "rank": 221
     },
     {
       "id": "llm7/minimax-m3.1-flash",
@@ -2586,7 +2586,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 220
+      "rank": 222
     },
     {
       "id": "llm7/Qwen3.8-Flash",
@@ -2598,7 +2598,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 223
+      "rank": 225
     },
     {
       "id": "llm7/XiaomiMiMo/MiMo-V2.6-Flash",
@@ -2610,7 +2610,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 228
+      "rank": 230
     },
     {
       "id": "llm7/XiaomiMiMo/MiMo-V2.6-Pro",
@@ -2622,7 +2622,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 229
+      "rank": 231
     }
   ]
 }

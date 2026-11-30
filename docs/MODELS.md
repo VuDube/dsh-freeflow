@@ -5,7 +5,7 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-11-29T19:21:08.766Z · **Providers:** 4 · **Models:** 203
+**Checked:** 2026-11-30T01:57:51.416Z · **Providers:** 4 · **Models:** 203
 
 ## Category summary
 
@@ -23,7 +23,7 @@
 
 | Provider | Status | Models | Chat probe |
 |---|---|---|---|
-| llm7 | ok | 85 | skipped |
+| llm7 | ok | 87 | skipped |
 | ovhcloud | ok | 23 | ✅ `Meta-Llama-3_3-70B-Instruct` |
 | kilo | ok | 12 | ✅ `kilo-auto/free` |
 | anonymous | ok | 110 | skipped |
@@ -230,10 +230,10 @@
 | 212 | `llm7/gpt-oss:120b` | llm7 | usage-based | large |
 | 214 | `llm7/Inkling-Small` | llm7 | usage-based | fast |
 | 215 | `llm7/kimi-k3.1-pro` | llm7 | usage-based | large |
-| 216 | `llm7/mimo-v2.6-flash` | llm7 | usage-based | fast |
-| 217 | `llm7/mimo-v2.6-pro` | llm7 | usage-based | large |
-| 219 | `llm7/minimax-m3` | llm7 | usage-based | fast |
-| 220 | `llm7/minimax-m3.1-flash` | llm7 | usage-based | fast |
+| 217 | `llm7/mimo-v2.6-flash` | llm7 | usage-based | fast |
+| 218 | `llm7/mimo-v2.6-pro` | llm7 | usage-based | large |
+| 221 | `llm7/minimax-m3` | llm7 | usage-based | fast |
+| 222 | `llm7/minimax-m3.1-flash` | llm7 | usage-based | fast |
 
 ...plus 3 more — full list in [MODELS.json](MODELS.json)
 
