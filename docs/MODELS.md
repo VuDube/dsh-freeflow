@@ -5,14 +5,14 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-12-03T19:33:54.758Z · **Providers:** 4 · **Models:** 206
+**Checked:** 2026-12-04T10:17:33.243Z · **Providers:** 4 · **Models:** 202
 
 ## Category summary
 
 | Category | Models |
 |---|---|
 | chat | 106 |
-| fast | 54 |
+| fast | 50 |
 | large | 16 |
 | reasoning | 15 |
 | vision | 6 |
@@ -23,8 +23,8 @@
 
 | Provider | Status | Models | Chat probe |
 |---|---|---|---|
-| llm7 | ok | 89 | skipped |
-| ovhcloud | ok | 23 | ❌ upstream timeout |
+| llm7 | ok | 87 | skipped |
+| ovhcloud | ok | 23 | ✅ `Meta-Llama-3_3-70B-Instruct` |
 | kilo | ok | 13 | ✅ `kilo-auto/free` |
 | anonymous | ok | 108 | skipped |
 
@@ -220,20 +220,20 @@
 | 196 | `llm7/gemini-3-flash` | llm7 | usage-based | fast |
 | 199 | `llm7/gemini-3.1-pro` | llm7 | usage-based | fast |
 | 200 | `llm7/gemini-3.5-flash-lite` | llm7 | usage-based | fast |
-| 201 | `llm7/gemini-3.6-flash` | llm7 | usage-based | fast |
-| 202 | `llm7/gemini-3.6-flash-high` | llm7 | usage-based | fast |
-| 203 | `llm7/gemini-3.8-flash` | llm7 | usage-based | fast |
-| 204 | `llm7/gemini-3.8-flash-high` | llm7 | usage-based | fast |
-| 205 | `llm7/gemini-4-carbon` | llm7 | usage-based | fast |
-| 206 | `llm7/gemini-4-hydrogen` | llm7 | usage-based | fast |
-| 207 | `llm7/gemini-4-neon` | llm7 | usage-based | fast |
-| 208 | `llm7/gemini-nano-banana-2.1` | llm7 | usage-based | fast |
-| 209 | `llm7/glm-5-3-flash-uncensored` | llm7 | usage-based | fast |
-| 210 | `llm7/glm-5.3-flash` | llm7 | usage-based | fast |
-| 215 | `llm7/gpt-oss:120b` | llm7 | usage-based | large |
-| 217 | `llm7/Inkling-Small` | llm7 | usage-based | fast |
-| 218 | `llm7/kimi-k3.1-pro` | llm7 | usage-based | large |
-| 219 | `llm7/mimo-v2.6-flash` | llm7 | usage-based | fast |
+| 201 | `llm7/gemini-3.8-flash` | llm7 | usage-based | fast |
+| 202 | `llm7/gemini-3.8-flash-high` | llm7 | usage-based | fast |
+| 203 | `llm7/gemini-4-argon` | llm7 | usage-based | fast |
+| 204 | `llm7/gemini-nano-banana-2.1` | llm7 | usage-based | fast |
+| 205 | `llm7/glm-5-3-flash-uncensored` | llm7 | usage-based | fast |
+| 206 | `llm7/glm-5.3-flash` | llm7 | usage-based | fast |
+| 211 | `llm7/gpt-oss:120b` | llm7 | usage-based | large |
+| 213 | `llm7/Inkling-Small` | llm7 | usage-based | fast |
+| 214 | `llm7/kimi-k3.1-pro` | llm7 | usage-based | large |
+| 216 | `llm7/mimo-v2.6-flash` | llm7 | usage-based | fast |
+| 217 | `llm7/mimo-v2.6-pro` | llm7 | usage-based | large |
+| 220 | `llm7/minimax-m3` | llm7 | usage-based | fast |
+| 221 | `llm7/minimax-m3.1-flash` | llm7 | usage-based | fast |
+| 224 | `llm7/Qwen3.8-Flash` | llm7 | usage-based | fast |
 
-...plus 6 more — full list in [MODELS.json](MODELS.json)
+...plus 2 more — full list in [MODELS.json](MODELS.json)
 
