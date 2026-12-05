@@ -5,7 +5,7 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-12-05T02:28:38.998Z · **Providers:** 4 · **Models:** 211
+**Checked:** 2026-12-05T12:05:57.255Z · **Providers:** 4 · **Models:** 210
 
 ## Category summary
 
@@ -17,13 +17,13 @@
 | reasoning | 15 |
 | vision | 6 |
 | small | 5 |
-| coder | 4 |
+| coder | 3 |
 
 ## Provider verification
 
 | Provider | Status | Models | Chat probe |
 |---|---|---|---|
-| llm7 | ok | 93 | skipped |
+| llm7 | ok | 92 | skipped |
 | ovhcloud | ok | 23 | ✅ `Meta-Llama-3_3-70B-Instruct` |
 | kilo | ok | 14 | ✅ `kilo-auto/free` |
 | anonymous | ok | 110 | skipped |
@@ -200,40 +200,40 @@
 | 175 | `llm7/claude-opus-5` | llm7 | usage-based | reasoning |
 | 176 | `llm7/claude-opus-5-5` | llm7 | usage-based | reasoning |
 | 177 | `llm7/claude-opus-5.5` | llm7 | usage-based | reasoning |
-| 178 | `llm7/codestral-latest` | llm7 | usage-based | coder |
-| 179 | `llm7/kimi-k2.7-code` | llm7 | usage-based | coder |
-| 180 | `ovhcloud/clef-flash` | ovhcloud | keyless | fast |
-| 181 | `ovhcloud/DeepSeek-V4.1-Flash-1017` | ovhcloud | keyless | fast |
-| 182 | `ovhcloud/gpt-oss-120b` | ovhcloud | keyless | large |
-| 183 | `ovhcloud/Meta-Llama-3_3-70B-Instruct` | ovhcloud | keyless | large |
-| 184 | `ovhcloud/Mistral-Small-3.2-24B-Instruct-2506` | ovhcloud | keyless | fast |
-| 185 | `ovhcloud/nemotron3-nano-30b` | ovhcloud | keyless | fast |
-| 186 | `ovhcloud/nemotron3-omni-30b` | ovhcloud | keyless | vision |
-| 187 | `ovhcloud/Olala-v1.0-mini-7A1B` | ovhcloud | keyless | small |
-| 188 | `ovhcloud/Qwen2.5-VL-72B-Instruct` | ovhcloud | keyless | vision |
-| 189 | `ovhcloud/qwen3-vl-30b-a3b` | ovhcloud | keyless | vision |
-| 190 | `ovhcloud/Qwen3.5-397B-A17B` | ovhcloud | keyless | large |
-| 191 | `ovhcloud/Qwen3.5-9B` | ovhcloud | keyless | small |
-| 192 | `ovhcloud/Qwen3Guard-Gen-0.6B` | ovhcloud | keyless | small |
-| 193 | `ovhcloud/Qwen3Guard-Gen-8B` | ovhcloud | keyless | small |
-| 194 | `llm7/chroma-v.46-flash` | llm7 | usage-based | fast |
-| 195 | `llm7/deepseek-v4-flash-0731-fast` | llm7 | usage-based | fast |
-| 196 | `llm7/deepseek-v4-flash:0731` | llm7 | usage-based | fast |
-| 197 | `llm7/deepseek-v4-pro` | llm7 | usage-based | large |
-| 198 | `llm7/deepseek-v4.1-flash-uncensored` | llm7 | usage-based | fast |
-| 200 | `llm7/gemini-3-flash` | llm7 | usage-based | fast |
-| 203 | `llm7/gemini-3.1-pro` | llm7 | usage-based | fast |
-| 204 | `llm7/gemini-3.5-flash-lite` | llm7 | usage-based | fast |
-| 205 | `llm7/gemini-3.6-flash` | llm7 | usage-based | fast |
-| 206 | `llm7/gemini-3.6-flash-high` | llm7 | usage-based | fast |
-| 207 | `llm7/gemini-3.8-flash` | llm7 | usage-based | fast |
-| 208 | `llm7/gemini-3.8-flash-high` | llm7 | usage-based | fast |
-| 209 | `llm7/gemini-4-argon` | llm7 | usage-based | fast |
-| 210 | `llm7/gemini-4-carbon` | llm7 | usage-based | fast |
-| 211 | `llm7/gemini-4-hydrogen` | llm7 | usage-based | fast |
-| 212 | `llm7/gemini-4-neon` | llm7 | usage-based | fast |
-| 213 | `llm7/gemini-nano-banana-2.1` | llm7 | usage-based | fast |
-| 214 | `llm7/glm-5-3-flash-uncensored` | llm7 | usage-based | fast |
+| 178 | `llm7/kimi-k2.7-code` | llm7 | usage-based | coder |
+| 179 | `ovhcloud/clef-flash` | ovhcloud | keyless | fast |
+| 180 | `ovhcloud/DeepSeek-V4.1-Flash-1017` | ovhcloud | keyless | fast |
+| 181 | `ovhcloud/gpt-oss-120b` | ovhcloud | keyless | large |
+| 182 | `ovhcloud/Meta-Llama-3_3-70B-Instruct` | ovhcloud | keyless | large |
+| 183 | `ovhcloud/Mistral-Small-3.2-24B-Instruct-2506` | ovhcloud | keyless | fast |
+| 184 | `ovhcloud/nemotron3-nano-30b` | ovhcloud | keyless | fast |
+| 185 | `ovhcloud/nemotron3-omni-30b` | ovhcloud | keyless | vision |
+| 186 | `ovhcloud/Olala-v1.0-mini-7A1B` | ovhcloud | keyless | small |
+| 187 | `ovhcloud/Qwen2.5-VL-72B-Instruct` | ovhcloud | keyless | vision |
+| 188 | `ovhcloud/qwen3-vl-30b-a3b` | ovhcloud | keyless | vision |
+| 189 | `ovhcloud/Qwen3.5-397B-A17B` | ovhcloud | keyless | large |
+| 190 | `ovhcloud/Qwen3.5-9B` | ovhcloud | keyless | small |
+| 191 | `ovhcloud/Qwen3Guard-Gen-0.6B` | ovhcloud | keyless | small |
+| 192 | `ovhcloud/Qwen3Guard-Gen-8B` | ovhcloud | keyless | small |
+| 193 | `llm7/chroma-v.46-flash` | llm7 | usage-based | fast |
+| 194 | `llm7/deepseek-v4-flash-0731-fast` | llm7 | usage-based | fast |
+| 195 | `llm7/deepseek-v4-flash:0731` | llm7 | usage-based | fast |
+| 196 | `llm7/deepseek-v4-pro` | llm7 | usage-based | large |
+| 197 | `llm7/deepseek-v4.1-flash-uncensored` | llm7 | usage-based | fast |
+| 199 | `llm7/gemini-3-flash` | llm7 | usage-based | fast |
+| 202 | `llm7/gemini-3.1-pro` | llm7 | usage-based | fast |
+| 203 | `llm7/gemini-3.5-flash-lite` | llm7 | usage-based | fast |
+| 204 | `llm7/gemini-3.6-flash` | llm7 | usage-based | fast |
+| 205 | `llm7/gemini-3.6-flash-high` | llm7 | usage-based | fast |
+| 206 | `llm7/gemini-3.8-flash` | llm7 | usage-based | fast |
+| 207 | `llm7/gemini-3.8-flash-high` | llm7 | usage-based | fast |
+| 208 | `llm7/gemini-4-argon` | llm7 | usage-based | fast |
+| 209 | `llm7/gemini-4-carbon` | llm7 | usage-based | fast |
+| 210 | `llm7/gemini-4-hydrogen` | llm7 | usage-based | fast |
+| 211 | `llm7/gemini-4-neon` | llm7 | usage-based | fast |
+| 212 | `llm7/gemini-nano-banana-2.1` | llm7 | usage-based | fast |
+| 213 | `llm7/glm-5-3-flash-uncensored` | llm7 | usage-based | fast |
+| 214 | `llm7/glm-5.3-flash` | llm7 | usage-based | fast |
 
-...plus 11 more — full list in [MODELS.json](MODELS.json)
+...plus 10 more — full list in [MODELS.json](MODELS.json)
 
