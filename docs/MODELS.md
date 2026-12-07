@@ -5,7 +5,7 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-12-07T02:36:24.661Z · **Providers:** 4 · **Models:** 210
+**Checked:** 2026-12-07T13:39:37.407Z · **Providers:** 4 · **Models:** 210
 
 ## Category summary
 
@@ -25,8 +25,8 @@
 |---|---|---|---|
 | llm7 | ok | 92 | skipped |
 | ovhcloud | ok | 23 | ✅ `Meta-Llama-3_3-70B-Instruct` |
-| kilo | ok | 14 | ✅ `kilo-auto/free` |
-| anonymous | ok | 110 | skipped |
+| kilo | ok | 13 | ✅ `kilo-auto/free` |
+| anonymous | ok | 111 | skipped |
 
 > **llm7:** llm7 now serves only pro/turbo usage-based models; chat needs a free LLM7_API_KEY. Model listing stays open.
 
@@ -157,38 +157,38 @@
 | 124 | `anonymous/deepseek-v4-pro` | anonymous | keyless | large |
 | 125 | `anonymous/deepseek-v4.1-flash` | anonymous | keyless | fast |
 | 126 | `anonymous/deepseek-v4.1-flash-free` | anonymous | keyless | fast |
-| 127 | `anonymous/gemini-3.5-flash` | anonymous | keyless | fast |
-| 128 | `anonymous/gemini-3.5-flash-lite` | anonymous | keyless | fast |
-| 129 | `anonymous/gemini-3.6-flash` | anonymous | keyless | fast |
-| 130 | `anonymous/gemini-3.7-flash` | anonymous | keyless | fast |
-| 131 | `anonymous/gemini-3.8-flash` | anonymous | keyless | fast |
-| 132 | `anonymous/gemini-4-argon` | anonymous | keyless | fast |
-| 133 | `anonymous/gemini-4-carbon` | anonymous | keyless | fast |
-| 134 | `anonymous/gemini-4-hydrogen` | anonymous | keyless | fast |
-| 135 | `anonymous/gemini-4-neon` | anonymous | keyless | fast |
-| 136 | `anonymous/gemini-decision-1` | anonymous | keyless | fast |
-| 139 | `anonymous/gemini-nano-banana-2.1` | anonymous | keyless | fast |
-| 140 | `anonymous/gemini-omni-1.2-flash` | anonymous | keyless | vision |
-| 141 | `anonymous/glm-5.3-flash` | anonymous | keyless | fast |
-| 142 | `anonymous/gpt-5-nano` | anonymous | keyless | fast |
-| 143 | `anonymous/gpt-5.1-codex-max` | anonymous | keyless | large |
-| 144 | `anonymous/gpt-5.1-codex-mini` | anonymous | keyless | fast |
-| 145 | `anonymous/gpt-5.4-mini` | anonymous | keyless | fast |
-| 146 | `anonymous/gpt-5.4-nano` | anonymous | keyless | fast |
-| 147 | `anonymous/gpt-5.4-pro` | anonymous | keyless | large |
-| 148 | `anonymous/gpt-5.5-pro` | anonymous | keyless | large |
-| 151 | `anonymous/grok-imagine-video-1.5-lite` | anonymous | keyless | fast |
-| 152 | `anonymous/hy4-flash-free` | anonymous | keyless | fast |
-| 153 | `anonymous/kimi-k3.1-pro` | anonymous | keyless | large |
-| 154 | `anonymous/mimo-v2.6-flash-free` | anonymous | keyless | fast |
-| 155 | `anonymous/minimax-m2.5` | anonymous | keyless | fast |
-| 156 | `anonymous/minimax-m2.7` | anonymous | keyless | fast |
-| 157 | `anonymous/minimax-m3` | anonymous | keyless | fast |
-| 159 | `anonymous/mistral-large-4` | anonymous | keyless | large |
-| 160 | `anonymous/nemotron-3.5-super-vl-free` | anonymous | keyless | vision |
-| 162 | `anonymous/qwen3.8-flash` | anonymous | keyless | fast |
-| 163 | `anonymous/qwen3.8-max` | anonymous | keyless | large |
-| 166 | `kilo/baidu/ernie-5.5-flash-preview:free` | kilo | keyless | fast |
+| 127 | `anonymous/deepseek-v4.1-flash-ultra-fast` | anonymous | keyless | fast |
+| 128 | `anonymous/gemini-3.5-flash` | anonymous | keyless | fast |
+| 129 | `anonymous/gemini-3.5-flash-lite` | anonymous | keyless | fast |
+| 130 | `anonymous/gemini-3.6-flash` | anonymous | keyless | fast |
+| 131 | `anonymous/gemini-3.7-flash` | anonymous | keyless | fast |
+| 132 | `anonymous/gemini-3.8-flash` | anonymous | keyless | fast |
+| 133 | `anonymous/gemini-4-argon` | anonymous | keyless | fast |
+| 134 | `anonymous/gemini-4-carbon` | anonymous | keyless | fast |
+| 135 | `anonymous/gemini-4-hydrogen` | anonymous | keyless | fast |
+| 136 | `anonymous/gemini-4-neon` | anonymous | keyless | fast |
+| 137 | `anonymous/gemini-decision-1` | anonymous | keyless | fast |
+| 140 | `anonymous/gemini-nano-banana-2.1` | anonymous | keyless | fast |
+| 141 | `anonymous/gemini-omni-1.2-flash` | anonymous | keyless | vision |
+| 142 | `anonymous/glm-5.3-flash` | anonymous | keyless | fast |
+| 143 | `anonymous/gpt-5-nano` | anonymous | keyless | fast |
+| 144 | `anonymous/gpt-5.1-codex-max` | anonymous | keyless | large |
+| 145 | `anonymous/gpt-5.1-codex-mini` | anonymous | keyless | fast |
+| 146 | `anonymous/gpt-5.4-mini` | anonymous | keyless | fast |
+| 147 | `anonymous/gpt-5.4-nano` | anonymous | keyless | fast |
+| 148 | `anonymous/gpt-5.4-pro` | anonymous | keyless | large |
+| 149 | `anonymous/gpt-5.5-pro` | anonymous | keyless | large |
+| 152 | `anonymous/grok-imagine-video-1.5-lite` | anonymous | keyless | fast |
+| 153 | `anonymous/hy4-flash-free` | anonymous | keyless | fast |
+| 154 | `anonymous/kimi-k3.1-pro` | anonymous | keyless | large |
+| 155 | `anonymous/mimo-v2.6-flash-free` | anonymous | keyless | fast |
+| 156 | `anonymous/minimax-m2.5` | anonymous | keyless | fast |
+| 157 | `anonymous/minimax-m2.7` | anonymous | keyless | fast |
+| 158 | `anonymous/minimax-m3` | anonymous | keyless | fast |
+| 160 | `anonymous/mistral-large-4` | anonymous | keyless | large |
+| 161 | `anonymous/nemotron-3.5-super-vl-free` | anonymous | keyless | vision |
+| 163 | `anonymous/qwen3.8-flash` | anonymous | keyless | fast |
+| 164 | `anonymous/qwen3.8-max` | anonymous | keyless | large |
 | 167 | `kilo/liquid/lfm-3-1.7b:free` | kilo | keyless | small |
 | 168 | `kilo/nvidia/nemotron-3-ultra-550b-a55b:free` | kilo | keyless | large |
 | 169 | `kilo/nvidia/nemotron-3.5-super-vl:free` | kilo | keyless | vision |
