@@ -5,7 +5,7 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-12-18T09:44:32.291Z · **Providers:** 4 · **Models:** 223
+**Checked:** 2026-12-18T16:18:50.179Z · **Providers:** 4 · **Models:** 223
 
 ## Category summary
 
@@ -25,7 +25,7 @@
 |---|---|---|---|
 | llm7 | ok | 90 | skipped |
 | ovhcloud | ok | 23 | ✅ `Meta-Llama-3_3-70B-Instruct` |
-| kilo | ok | 14 | ✅ `kilo-auto/free` |
+| kilo | ok | 14 | ❌ upstream timeout |
 | anonymous | ok | 132 | skipped |
 
 > **llm7:** llm7 now serves only pro/turbo usage-based models; chat needs a free LLM7_API_KEY. Model listing stays open.
