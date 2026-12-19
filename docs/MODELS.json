@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-19T06:21:20.712Z",
+  "checkedAt": "2026-12-19T13:18:42.333Z",
   "providers": [
     {
       "id": "llm7",
       "label": "LLM7.io (free API key required)",
       "status": "ok",
-      "models": 92,
+      "models": 91,
       "chat": null,
       "note": "llm7 now serves only pro/turbo usage-based models; chat needs a free LLM7_API_KEY. Model listing stays open."
     },
@@ -16,10 +16,11 @@
       "models": 23,
       "chat": {
         "model": "Meta-Llama-3_3-70B-Instruct",
-        "status": 200,
-        "verified": true,
-        "rateLimited": false,
-        "sample": "{\"id\":\"chatcmpl-966205b5e143d0f2\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
+        "status": 429,
+        "verified": false,
+        "rateLimited": true,
+        "sample": "{\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"391c1665f903e469572e27786ec05e3c\"",
+        "retriedAfterRateLimit": true
       }
     },
     {
@@ -32,7 +33,7 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"01a28cf6-95e2-73df-8645-cbfe1f4d0eca\",\"object\":\"chat.completion\",\"created\":17976613"
+        "sample": "{\"id\":\"01a28e74-bd0b-73ec-b88d-e56e90ab33c3\",\"object\":\"chat.completion\",\"created\":17976863"
       }
     },
     {
@@ -43,10 +44,10 @@
       "chat": null
     }
   ],
-  "total": 228,
+  "total": 227,
   "categories": {
     "chat": 124,
-    "fast": 58,
+    "fast": 57,
     "large": 16,
     "reasoning": 15,
     "vision": 7,
@@ -2681,18 +2682,6 @@
       "rank": 226
     },
     {
-      "id": "llm7/deepseek-v4.1-flash-1017",
-      "upstream_model": "deepseek-v4.1-flash-1017",
-      "provider": "llm7",
-      "tier": "usage-based",
-      "category": "fast",
-      "score": 0,
-      "reasons": [
-        "provider unavailable"
-      ],
-      "rank": 227
-    },
-    {
       "id": "llm7/deepseek-v4.1-flash-uncensored",
       "upstream_model": "deepseek-v4.1-flash-uncensored",
       "provider": "llm7",
@@ -2702,7 +2691,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 228
+      "rank": 227
     },
     {
       "id": "llm7/gemini-3-flash",
@@ -2714,7 +2703,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 230
+      "rank": 229
     },
     {
       "id": "llm7/gemini-3.1-pro",
@@ -2726,7 +2715,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 233
+      "rank": 232
     },
     {
       "id": "llm7/gemini-3.6-flash",
@@ -2738,7 +2727,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 234
+      "rank": 233
     },
     {
       "id": "llm7/gemini-3.6-flash-high",
@@ -2750,7 +2739,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 235
+      "rank": 234
     },
     {
       "id": "llm7/gemini-3.8-flash",
@@ -2762,7 +2751,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 236
+      "rank": 235
     },
     {
       "id": "llm7/gemini-4-carbon",
@@ -2774,7 +2763,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 237
+      "rank": 236
     },
     {
       "id": "llm7/gemini-4-hydrogen",
@@ -2786,7 +2775,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 238
+      "rank": 237
     },
     {
       "id": "llm7/gemini-4-neon",
@@ -2798,7 +2787,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 239
+      "rank": 238
     },
     {
       "id": "llm7/gemini-nano-banana-2.1",
@@ -2810,7 +2799,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 240
+      "rank": 239
     },
     {
       "id": "llm7/glm-5-3-flash-uncensored",
@@ -2822,7 +2811,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 241
+      "rank": 240
     },
     {
       "id": "llm7/glm-5.3-flash",
@@ -2834,7 +2823,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 242
+      "rank": 241
     },
     {
       "id": "llm7/gpt-oss:120b",
@@ -2846,7 +2835,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 247
+      "rank": 246
     },
     {
       "id": "llm7/kimi-k3.1-pro",
@@ -2858,7 +2847,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 249
+      "rank": 248
     },
     {
       "id": "llm7/mimo-v2.6-flash",
@@ -2870,7 +2859,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 251
+      "rank": 250
     },
     {
       "id": "llm7/mimo-v2.6-pro",
@@ -2882,7 +2871,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 252
+      "rank": 251
     },
     {
       "id": "llm7/minimax-m3",
@@ -2894,7 +2883,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 255
+      "rank": 254
     },
     {
       "id": "llm7/minimax-m3.1-flash",
@@ -2906,7 +2895,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 256
+      "rank": 255
     },
     {
       "id": "llm7/Qwen3.8-Flash",
@@ -2918,7 +2907,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 259
+      "rank": 258
     },
     {
       "id": "llm7/XiaomiMiMo/MiMo-V2.6-Flash",
@@ -2930,7 +2919,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 264
+      "rank": 263
     },
     {
       "id": "llm7/XiaomiMiMo/MiMo-V2.6-Pro",
@@ -2942,7 +2931,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 265
+      "rank": 264
     }
   ]
 }

@@ -5,14 +5,14 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-12-19T06:21:20.712Z · **Providers:** 4 · **Models:** 228
+**Checked:** 2026-12-19T13:18:42.333Z · **Providers:** 4 · **Models:** 227
 
 ## Category summary
 
 | Category | Models |
 |---|---|
 | chat | 124 |
-| fast | 58 |
+| fast | 57 |
 | large | 16 |
 | reasoning | 15 |
 | vision | 7 |
@@ -23,8 +23,8 @@
 
 | Provider | Status | Models | Chat probe |
 |---|---|---|---|
-| llm7 | ok | 92 | skipped |
-| ovhcloud | ok | 23 | ✅ `Meta-Llama-3_3-70B-Instruct` |
+| llm7 | ok | 91 | skipped |
+| ovhcloud | ok | 23 | ⏳ rate limited (429) — model list verified; chat probe retried next hourly run |
 | kilo | ok | 14 | ✅ `kilo-auto/free` |
 | anonymous | ok | 137 | skipped |
 
@@ -235,5 +235,5 @@
 | 219 | `ovhcloud/Qwen3.5-397B-A17B` | ovhcloud | keyless | large |
 | 220 | `ovhcloud/Qwen3.5-9B` | ovhcloud | keyless | small |
 
-...plus 28 more — full list in [MODELS.json](MODELS.json)
+...plus 27 more — full list in [MODELS.json](MODELS.json)
 
