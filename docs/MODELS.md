@@ -5,7 +5,7 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-12-22T09:01:36.716Z · **Providers:** 4 · **Models:** 237
+**Checked:** 2026-12-22T16:52:52.741Z · **Providers:** 4 · **Models:** 237
 
 ## Category summary
 
@@ -23,9 +23,9 @@
 
 | Provider | Status | Models | Chat probe |
 |---|---|---|---|
-| llm7 | ok | 92 | skipped |
+| llm7 | ok | 89 | skipped |
 | ovhcloud | ok | 23 | ⏳ rate limited (429) — model list verified; chat probe retried next hourly run |
-| kilo | ok | 15 | ✅ `kilo-auto/free` |
+| kilo | ok | 16 | ✅ `kilo-auto/free` |
 | anonymous | ok | 146 | skipped |
 
 > **llm7:** llm7 now serves only pro/turbo usage-based models; chat needs a free LLM7_API_KEY. Model listing stays open.
@@ -107,55 +107,55 @@
 | 71 | `kilo/kilo-auto/free` | kilo | keyless | chat |
 | 72 | `kilo/nvidia/nemotron-3.5-lightning:free` | kilo | keyless | chat |
 | 73 | `kilo/openrouter/free` | kilo | keyless | chat |
-| 74 | `kilo/prime-intellect/intellect-4:free` | kilo | keyless | chat |
-| 75 | `kilo/recursive/flint-v1.1:free` | kilo | keyless | chat |
-| 76 | `kilo/reflection/beam-contributor` | kilo | keyless | chat |
-| 77 | `kilo/scaledown/toolcall-fast:free` | kilo | keyless | chat |
-| 78 | `kilo/scaledown/toolcall:free` | kilo | keyless | chat |
-| 79 | `kilo/stealth/glyph-cluster` | kilo | keyless | chat |
-| 80 | `ovhcloud/gemma-4-26b-a4b` | ovhcloud | keyless | chat |
-| 81 | `ovhcloud/gpt-oss-20b` | ovhcloud | keyless | chat |
-| 82 | `ovhcloud/laguna-xs-2.1` | ovhcloud | keyless | chat |
-| 83 | `ovhcloud/Olala-v1.0-summarise` | ovhcloud | keyless | chat |
-| 84 | `ovhcloud/Olala-v1.0-translate` | ovhcloud | keyless | chat |
-| 85 | `ovhcloud/Qwen3.6-27B` | ovhcloud | keyless | chat |
-| 86 | `ovhcloud/qwen3.6-35b-a3b` | ovhcloud | keyless | chat |
-| 87 | `ovhcloud/Qwen3.8-27B` | ovhcloud | keyless | chat |
-| 88 | `ovhcloud/solaria-3` | ovhcloud | keyless | chat |
-| 89 | `anonymous/claude-opus-4-5` | anonymous | keyless | reasoning |
-| 90 | `anonymous/claude-opus-4-6` | anonymous | keyless | reasoning |
-| 91 | `anonymous/claude-opus-4-7` | anonymous | keyless | reasoning |
-| 92 | `anonymous/claude-opus-4-8` | anonymous | keyless | reasoning |
-| 93 | `anonymous/claude-opus-5` | anonymous | keyless | reasoning |
-| 94 | `anonymous/claude-opus-5-5` | anonymous | keyless | reasoning |
-| 95 | `anonymous/claude-opus-5-6` | anonymous | keyless | reasoning |
-| 96 | `anonymous/codestral-embed` | anonymous | keyless | coder |
-| 97 | `anonymous/voyage-code-4` | anonymous | keyless | coder |
-| 98 | `kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | kilo | keyless | reasoning |
-| 99 | `llm7/anthropic/claude-sonnet-4-6` | llm7 | usage-based | chat |
-| 100 | `llm7/anthropic/claude-sonnet-5` | llm7 | usage-based | chat |
-| 101 | `llm7/anthropic/claude-sonnet-5-5` | llm7 | usage-based | chat |
-| 102 | `llm7/claude-fable-5` | llm7 | usage-based | chat |
-| 103 | `llm7/claude-fable-5-2` | llm7 | usage-based | chat |
-| 104 | `llm7/claude-haiku-4-5` | llm7 | usage-based | chat |
-| 105 | `llm7/claude-haiku-5-5` | llm7 | usage-based | chat |
-| 106 | `llm7/claude-sonnet-4-6` | llm7 | usage-based | chat |
-| 107 | `llm7/claude-sonnet-5` | llm7 | usage-based | chat |
-| 108 | `llm7/codex/gpt-5.6-sol` | llm7 | usage-based | chat |
-| 109 | `llm7/codex/gpt-5.6-terra` | llm7 | usage-based | chat |
-| 110 | `llm7/codex/gpt-6-astra` | llm7 | usage-based | chat |
-| 111 | `llm7/dark-beast-krea2` | llm7 | usage-based | chat |
-| 112 | `llm7/ergo` | llm7 | usage-based | chat |
-| 113 | `llm7/gemma-3-27b` | llm7 | usage-based | chat |
-| 114 | `llm7/gemma-4-uncensored` | llm7 | usage-based | chat |
-| 115 | `llm7/gemma4:31b` | llm7 | usage-based | chat |
-| 116 | `llm7/glm-5.2` | llm7 | usage-based | chat |
-| 117 | `llm7/glm-5.3` | llm7 | usage-based | chat |
-| 118 | `llm7/glm-5.3-uncensored` | llm7 | usage-based | chat |
-| 119 | `llm7/glm-5.4` | llm7 | usage-based | chat |
-| 120 | `llm7/gpt-5.6-luna` | llm7 | usage-based | chat |
-| 121 | `llm7/gpt-5.6-sol` | llm7 | usage-based | chat |
-| 122 | `llm7/gpt-5.6-terra` | llm7 | usage-based | chat |
+| 74 | `kilo/particle-ai/particle-1:free` | kilo | keyless | chat |
+| 75 | `kilo/prime-intellect/intellect-4:free` | kilo | keyless | chat |
+| 76 | `kilo/recursive/flint-v1.1:free` | kilo | keyless | chat |
+| 77 | `kilo/reflection/beam-contributor` | kilo | keyless | chat |
+| 78 | `kilo/scaledown/toolcall-fast:free` | kilo | keyless | chat |
+| 79 | `kilo/scaledown/toolcall:free` | kilo | keyless | chat |
+| 80 | `kilo/stealth/glyph-cluster` | kilo | keyless | chat |
+| 81 | `ovhcloud/gemma-4-26b-a4b` | ovhcloud | keyless | chat |
+| 82 | `ovhcloud/gpt-oss-20b` | ovhcloud | keyless | chat |
+| 83 | `ovhcloud/laguna-xs-2.1` | ovhcloud | keyless | chat |
+| 84 | `ovhcloud/Olala-v1.0-summarise` | ovhcloud | keyless | chat |
+| 85 | `ovhcloud/Olala-v1.0-translate` | ovhcloud | keyless | chat |
+| 86 | `ovhcloud/Qwen3.6-27B` | ovhcloud | keyless | chat |
+| 87 | `ovhcloud/qwen3.6-35b-a3b` | ovhcloud | keyless | chat |
+| 88 | `ovhcloud/Qwen3.8-27B` | ovhcloud | keyless | chat |
+| 89 | `ovhcloud/solaria-3` | ovhcloud | keyless | chat |
+| 90 | `anonymous/claude-opus-4-5` | anonymous | keyless | reasoning |
+| 91 | `anonymous/claude-opus-4-6` | anonymous | keyless | reasoning |
+| 92 | `anonymous/claude-opus-4-7` | anonymous | keyless | reasoning |
+| 93 | `anonymous/claude-opus-4-8` | anonymous | keyless | reasoning |
+| 94 | `anonymous/claude-opus-5` | anonymous | keyless | reasoning |
+| 95 | `anonymous/claude-opus-5-5` | anonymous | keyless | reasoning |
+| 96 | `anonymous/claude-opus-5-6` | anonymous | keyless | reasoning |
+| 97 | `anonymous/codestral-embed` | anonymous | keyless | coder |
+| 98 | `anonymous/voyage-code-4` | anonymous | keyless | coder |
+| 99 | `kilo/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | kilo | keyless | reasoning |
+| 100 | `llm7/anthropic/claude-sonnet-4-6` | llm7 | usage-based | chat |
+| 101 | `llm7/anthropic/claude-sonnet-5` | llm7 | usage-based | chat |
+| 102 | `llm7/anthropic/claude-sonnet-5-5` | llm7 | usage-based | chat |
+| 103 | `llm7/claude-fable-5` | llm7 | usage-based | chat |
+| 104 | `llm7/claude-fable-5-2` | llm7 | usage-based | chat |
+| 105 | `llm7/claude-haiku-4-5` | llm7 | usage-based | chat |
+| 106 | `llm7/claude-haiku-5-5` | llm7 | usage-based | chat |
+| 107 | `llm7/claude-sonnet-4-6` | llm7 | usage-based | chat |
+| 108 | `llm7/claude-sonnet-5` | llm7 | usage-based | chat |
+| 109 | `llm7/codex/gpt-5.6-sol` | llm7 | usage-based | chat |
+| 110 | `llm7/codex/gpt-5.6-terra` | llm7 | usage-based | chat |
+| 111 | `llm7/codex/gpt-6-astra` | llm7 | usage-based | chat |
+| 112 | `llm7/dark-beast-krea2` | llm7 | usage-based | chat |
+| 113 | `llm7/ergo` | llm7 | usage-based | chat |
+| 114 | `llm7/gemma-3-27b` | llm7 | usage-based | chat |
+| 115 | `llm7/gemma-4-uncensored` | llm7 | usage-based | chat |
+| 116 | `llm7/gemma4:31b` | llm7 | usage-based | chat |
+| 117 | `llm7/glm-5.2` | llm7 | usage-based | chat |
+| 118 | `llm7/glm-5.3` | llm7 | usage-based | chat |
+| 119 | `llm7/glm-5.3-uncensored` | llm7 | usage-based | chat |
+| 120 | `llm7/glm-5.4` | llm7 | usage-based | chat |
+| 121 | `llm7/gpt-5.6-luna` | llm7 | usage-based | chat |
+| 122 | `llm7/gpt-5.6-sol` | llm7 | usage-based | chat |
 | 123 | `llm7/gpt-6-astra` | llm7 | usage-based | chat |
 | 124 | `llm7/gpt-6-luna` | llm7 | usage-based | chat |
 | 125 | `llm7/gpt-6-sol` | llm7 | usage-based | chat |
