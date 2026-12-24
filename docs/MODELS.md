@@ -5,14 +5,14 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-12-24T03:22:19.279Z · **Providers:** 4 · **Models:** 227
+**Checked:** 2026-12-24T11:36:48.252Z · **Providers:** 4 · **Models:** 229
 
 ## Category summary
 
 | Category | Models |
 |---|---|
-| chat | 121 |
-| fast | 58 |
+| chat | 122 |
+| fast | 59 |
 | reasoning | 16 |
 | large | 16 |
 | vision | 8 |
@@ -147,93 +147,93 @@
 | 111 | `llm7/gemma4:31b` | llm7 | usage-based | chat |
 | 112 | `llm7/glm-5.2` | llm7 | usage-based | chat |
 | 113 | `llm7/glm-5.3` | llm7 | usage-based | chat |
-| 114 | `llm7/glm-5.4` | llm7 | usage-based | chat |
-| 115 | `llm7/gpt-5.6-luna` | llm7 | usage-based | chat |
-| 116 | `llm7/gpt-5.6-sol` | llm7 | usage-based | chat |
-| 117 | `llm7/gpt-6-astra` | llm7 | usage-based | chat |
-| 118 | `llm7/gpt-6-luna` | llm7 | usage-based | chat |
-| 119 | `llm7/gpt-6-sol` | llm7 | usage-based | chat |
-| 120 | `llm7/gpt-6.1-sol` | llm7 | usage-based | chat |
-| 121 | `llm7/gpt-6.2-astra` | llm7 | usage-based | chat |
-| 122 | `llm7/gpt-6.2-sol` | llm7 | usage-based | chat |
-| 123 | `llm7/gpt-6.3-astra` | llm7 | usage-based | chat |
-| 124 | `llm7/gpt-oss:20b` | llm7 | usage-based | chat |
-| 125 | `llm7/grok-4.7` | llm7 | usage-based | chat |
-| 126 | `llm7/hy4` | llm7 | usage-based | chat |
-| 127 | `llm7/jev-latest` | llm7 | usage-based | chat |
-| 128 | `llm7/kimi-k2.6` | llm7 | usage-based | chat |
-| 129 | `llm7/llama-4-maverick` | llm7 | usage-based | chat |
-| 130 | `llm7/mistral-Nemo-Instruct-2407` | llm7 | usage-based | chat |
-| 131 | `llm7/muse-spark-open` | llm7 | usage-based | chat |
-| 135 | `anonymous/deepseek-v4-pro` | anonymous | keyless | large |
-| 136 | `anonymous/deepseek-v4.1-flash` | anonymous | keyless | fast |
-| 137 | `anonymous/deepseek-v4.1-flash-fast` | anonymous | keyless | fast |
-| 138 | `anonymous/deepseek-v4.1-flash-free` | anonymous | keyless | fast |
-| 139 | `anonymous/deepseek-v4.1-flash-ultra-fast` | anonymous | keyless | fast |
-| 140 | `anonymous/gemini-3.5-flash` | anonymous | keyless | fast |
-| 141 | `anonymous/gemini-3.5-flash-lite` | anonymous | keyless | fast |
-| 142 | `anonymous/gemini-3.6-flash` | anonymous | keyless | fast |
-| 143 | `anonymous/gemini-3.7-flash` | anonymous | keyless | fast |
-| 144 | `anonymous/gemini-3.8-flash` | anonymous | keyless | fast |
-| 147 | `anonymous/gemini-4-argon` | anonymous | keyless | fast |
-| 148 | `anonymous/gemini-4-carbon` | anonymous | keyless | fast |
-| 149 | `anonymous/gemini-4-hydrogen` | anonymous | keyless | fast |
-| 150 | `anonymous/gemini-4-neon` | anonymous | keyless | fast |
-| 151 | `anonymous/gemini-decision-1` | anonymous | keyless | fast |
-| 152 | `anonymous/gemini-decision-2` | anonymous | keyless | fast |
-| 155 | `anonymous/gemini-helium` | anonymous | keyless | fast |
-| 156 | `anonymous/gemini-nano-banana-2.1` | anonymous | keyless | fast |
-| 157 | `anonymous/gemini-nano-banana-3` | anonymous | keyless | fast |
-| 158 | `anonymous/gemini-omni-1.2-flash` | anonymous | keyless | vision |
-| 159 | `anonymous/gemini-transcribe-1` | anonymous | keyless | fast |
-| 160 | `anonymous/glm-5.3-flash` | anonymous | keyless | fast |
-| 161 | `anonymous/gpt-5.1-codex-max` | anonymous | keyless | large |
-| 162 | `anonymous/gpt-5.1-codex-mini` | anonymous | keyless | fast |
-| 163 | `anonymous/gpt-5.4-mini` | anonymous | keyless | fast |
-| 164 | `anonymous/gpt-5.4-nano` | anonymous | keyless | fast |
-| 165 | `anonymous/gpt-5.4-pro` | anonymous | keyless | large |
-| 166 | `anonymous/gpt-5.5-pro` | anonymous | keyless | large |
-| 169 | `anonymous/grok-imagine-video-1.5-lite` | anonymous | keyless | fast |
-| 171 | `anonymous/hy4-flash-free` | anonymous | keyless | fast |
-| 172 | `anonymous/kimi-k3.1-pro` | anonymous | keyless | large |
-| 173 | `anonymous/kimi-k3.1-pro-fast` | anonymous | keyless | large |
-| 174 | `anonymous/mimo-v2.6-flash-free` | anonymous | keyless | fast |
-| 175 | `anonymous/minimax-h3-highspeed` | anonymous | keyless | fast |
-| 177 | `anonymous/minimax-h3-lite` | anonymous | keyless | fast |
-| 178 | `anonymous/minimax-h3-video` | anonymous | keyless | fast |
-| 179 | `anonymous/minimax-m2.5` | anonymous | keyless | fast |
-| 180 | `anonymous/minimax-m2.7` | anonymous | keyless | fast |
-| 181 | `anonymous/minimax-m3` | anonymous | keyless | fast |
-| 182 | `anonymous/minimax-m3.1-flash` | anonymous | keyless | fast |
-| 184 | `anonymous/mistral-large-4` | anonymous | keyless | large |
-| 186 | `anonymous/nemotron-3.5-super-vl` | anonymous | keyless | vision |
-| 187 | `anonymous/nemotron-3.5-super-vl-free` | anonymous | keyless | vision |
-| 189 | `anonymous/qwen3.8-flash` | anonymous | keyless | fast |
-| 190 | `anonymous/qwen3.8-max` | anonymous | keyless | large |
-| 191 | `anonymous/qwen3.8-omni-flash` | anonymous | keyless | vision |
-| 192 | `anonymous/seedance-2.5-flash` | anonymous | keyless | fast |
-| 200 | `kilo/liquid/lfm-3-1.7b:free` | kilo | keyless | small |
-| 201 | `kilo/nvidia/nemotron-3-ultra-550b-a55b:free` | kilo | keyless | large |
-| 202 | `kilo/nvidia/nemotron-3.5-super-vl:free` | kilo | keyless | vision |
-| 203 | `kilo/upstage/solar-mini-4-5-free` | kilo | keyless | fast |
-| 204 | `llm7/anthropic/claude-opus-4-6` | llm7 | usage-based | reasoning |
-| 205 | `llm7/anthropic/claude-opus-4-7` | llm7 | usage-based | reasoning |
-| 206 | `llm7/anthropic/claude-opus-4-8` | llm7 | usage-based | reasoning |
-| 207 | `llm7/claude-opus-4-6` | llm7 | usage-based | reasoning |
-| 208 | `llm7/claude-opus-4-8` | llm7 | usage-based | reasoning |
-| 209 | `llm7/claude-opus-5` | llm7 | usage-based | reasoning |
-| 210 | `llm7/claude-opus-5-5` | llm7 | usage-based | reasoning |
-| 211 | `llm7/claude-opus-5.5` | llm7 | usage-based | reasoning |
-| 212 | `llm7/kimi-k2.7-code` | llm7 | usage-based | coder |
-| 213 | `ovhcloud/clef-flash` | ovhcloud | keyless | fast |
-| 214 | `ovhcloud/DeepSeek-V4.1-Flash-1017` | ovhcloud | keyless | fast |
-| 215 | `ovhcloud/gpt-oss-120b` | ovhcloud | keyless | large |
-| 216 | `ovhcloud/Meta-Llama-3_3-70B-Instruct` | ovhcloud | keyless | large |
-| 217 | `ovhcloud/Mistral-Small-3.2-24B-Instruct-2506` | ovhcloud | keyless | fast |
-| 218 | `ovhcloud/nemotron3-nano-30b` | ovhcloud | keyless | fast |
-| 219 | `ovhcloud/nemotron3-omni-30b` | ovhcloud | keyless | vision |
-| 220 | `ovhcloud/Olala-v1.0-mini-7A1B` | ovhcloud | keyless | small |
-| 221 | `ovhcloud/Qwen2.5-VL-72B-Instruct` | ovhcloud | keyless | vision |
+| 114 | `llm7/glm-5.3-uncensored` | llm7 | usage-based | chat |
+| 115 | `llm7/glm-5.4` | llm7 | usage-based | chat |
+| 116 | `llm7/gpt-5.6-luna` | llm7 | usage-based | chat |
+| 117 | `llm7/gpt-5.6-sol` | llm7 | usage-based | chat |
+| 118 | `llm7/gpt-6-astra` | llm7 | usage-based | chat |
+| 119 | `llm7/gpt-6-luna` | llm7 | usage-based | chat |
+| 120 | `llm7/gpt-6-sol` | llm7 | usage-based | chat |
+| 121 | `llm7/gpt-6.1-sol` | llm7 | usage-based | chat |
+| 122 | `llm7/gpt-6.2-astra` | llm7 | usage-based | chat |
+| 123 | `llm7/gpt-6.2-sol` | llm7 | usage-based | chat |
+| 124 | `llm7/gpt-6.3-astra` | llm7 | usage-based | chat |
+| 125 | `llm7/gpt-oss:20b` | llm7 | usage-based | chat |
+| 126 | `llm7/grok-4.7` | llm7 | usage-based | chat |
+| 127 | `llm7/hy4` | llm7 | usage-based | chat |
+| 128 | `llm7/jev-latest` | llm7 | usage-based | chat |
+| 129 | `llm7/kimi-k2.6` | llm7 | usage-based | chat |
+| 130 | `llm7/llama-4-maverick` | llm7 | usage-based | chat |
+| 131 | `llm7/mistral-Nemo-Instruct-2407` | llm7 | usage-based | chat |
+| 132 | `llm7/muse-spark-open` | llm7 | usage-based | chat |
+| 136 | `anonymous/deepseek-v4-pro` | anonymous | keyless | large |
+| 137 | `anonymous/deepseek-v4.1-flash` | anonymous | keyless | fast |
+| 138 | `anonymous/deepseek-v4.1-flash-fast` | anonymous | keyless | fast |
+| 139 | `anonymous/deepseek-v4.1-flash-free` | anonymous | keyless | fast |
+| 140 | `anonymous/deepseek-v4.1-flash-ultra-fast` | anonymous | keyless | fast |
+| 141 | `anonymous/gemini-3.5-flash` | anonymous | keyless | fast |
+| 142 | `anonymous/gemini-3.5-flash-lite` | anonymous | keyless | fast |
+| 143 | `anonymous/gemini-3.6-flash` | anonymous | keyless | fast |
+| 144 | `anonymous/gemini-3.7-flash` | anonymous | keyless | fast |
+| 145 | `anonymous/gemini-3.8-flash` | anonymous | keyless | fast |
+| 148 | `anonymous/gemini-4-argon` | anonymous | keyless | fast |
+| 149 | `anonymous/gemini-4-carbon` | anonymous | keyless | fast |
+| 150 | `anonymous/gemini-4-hydrogen` | anonymous | keyless | fast |
+| 151 | `anonymous/gemini-4-neon` | anonymous | keyless | fast |
+| 152 | `anonymous/gemini-decision-1` | anonymous | keyless | fast |
+| 153 | `anonymous/gemini-decision-2` | anonymous | keyless | fast |
+| 156 | `anonymous/gemini-helium` | anonymous | keyless | fast |
+| 157 | `anonymous/gemini-nano-banana-2.1` | anonymous | keyless | fast |
+| 158 | `anonymous/gemini-nano-banana-3` | anonymous | keyless | fast |
+| 159 | `anonymous/gemini-omni-1.2-flash` | anonymous | keyless | vision |
+| 160 | `anonymous/gemini-transcribe-1` | anonymous | keyless | fast |
+| 161 | `anonymous/glm-5.3-flash` | anonymous | keyless | fast |
+| 162 | `anonymous/gpt-5.1-codex-max` | anonymous | keyless | large |
+| 163 | `anonymous/gpt-5.1-codex-mini` | anonymous | keyless | fast |
+| 164 | `anonymous/gpt-5.4-mini` | anonymous | keyless | fast |
+| 165 | `anonymous/gpt-5.4-nano` | anonymous | keyless | fast |
+| 166 | `anonymous/gpt-5.4-pro` | anonymous | keyless | large |
+| 167 | `anonymous/gpt-5.5-pro` | anonymous | keyless | large |
+| 170 | `anonymous/grok-imagine-video-1.5-lite` | anonymous | keyless | fast |
+| 172 | `anonymous/hy4-flash-free` | anonymous | keyless | fast |
+| 173 | `anonymous/kimi-k3.1-pro` | anonymous | keyless | large |
+| 174 | `anonymous/kimi-k3.1-pro-fast` | anonymous | keyless | large |
+| 175 | `anonymous/mimo-v2.6-flash-free` | anonymous | keyless | fast |
+| 176 | `anonymous/minimax-h3-highspeed` | anonymous | keyless | fast |
+| 178 | `anonymous/minimax-h3-lite` | anonymous | keyless | fast |
+| 179 | `anonymous/minimax-h3-video` | anonymous | keyless | fast |
+| 180 | `anonymous/minimax-m2.5` | anonymous | keyless | fast |
+| 181 | `anonymous/minimax-m2.7` | anonymous | keyless | fast |
+| 182 | `anonymous/minimax-m3` | anonymous | keyless | fast |
+| 183 | `anonymous/minimax-m3.1-flash` | anonymous | keyless | fast |
+| 185 | `anonymous/mistral-large-4` | anonymous | keyless | large |
+| 187 | `anonymous/nemotron-3.5-super-vl` | anonymous | keyless | vision |
+| 188 | `anonymous/nemotron-3.5-super-vl-free` | anonymous | keyless | vision |
+| 190 | `anonymous/qwen3.8-flash` | anonymous | keyless | fast |
+| 191 | `anonymous/qwen3.8-max` | anonymous | keyless | large |
+| 192 | `anonymous/qwen3.8-omni-flash` | anonymous | keyless | vision |
+| 193 | `anonymous/seedance-2.5-flash` | anonymous | keyless | fast |
+| 201 | `kilo/liquid/lfm-3-1.7b:free` | kilo | keyless | small |
+| 202 | `kilo/nvidia/nemotron-3-ultra-550b-a55b:free` | kilo | keyless | large |
+| 203 | `kilo/nvidia/nemotron-3.5-super-vl:free` | kilo | keyless | vision |
+| 204 | `kilo/upstage/solar-mini-4-5-free` | kilo | keyless | fast |
+| 205 | `llm7/anthropic/claude-opus-4-6` | llm7 | usage-based | reasoning |
+| 206 | `llm7/anthropic/claude-opus-4-7` | llm7 | usage-based | reasoning |
+| 207 | `llm7/anthropic/claude-opus-4-8` | llm7 | usage-based | reasoning |
+| 208 | `llm7/claude-opus-4-6` | llm7 | usage-based | reasoning |
+| 209 | `llm7/claude-opus-4-8` | llm7 | usage-based | reasoning |
+| 210 | `llm7/claude-opus-5` | llm7 | usage-based | reasoning |
+| 211 | `llm7/claude-opus-5-5` | llm7 | usage-based | reasoning |
+| 212 | `llm7/claude-opus-5.5` | llm7 | usage-based | reasoning |
+| 213 | `llm7/kimi-k2.7-code` | llm7 | usage-based | coder |
+| 214 | `ovhcloud/clef-flash` | ovhcloud | keyless | fast |
+| 215 | `ovhcloud/DeepSeek-V4.1-Flash-1017` | ovhcloud | keyless | fast |
+| 216 | `ovhcloud/gpt-oss-120b` | ovhcloud | keyless | large |
+| 217 | `ovhcloud/Meta-Llama-3_3-70B-Instruct` | ovhcloud | keyless | large |
+| 218 | `ovhcloud/Mistral-Small-3.2-24B-Instruct-2506` | ovhcloud | keyless | fast |
+| 219 | `ovhcloud/nemotron3-nano-30b` | ovhcloud | keyless | fast |
+| 220 | `ovhcloud/nemotron3-omni-30b` | ovhcloud | keyless | vision |
+| 221 | `ovhcloud/Olala-v1.0-mini-7A1B` | ovhcloud | keyless | small |
 
-...plus 27 more — full list in [MODELS.json](MODELS.json)
+...plus 29 more — full list in [MODELS.json](MODELS.json)
 
