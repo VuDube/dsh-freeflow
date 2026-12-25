@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-25T14:01:59.193Z",
+  "checkedAt": "2026-12-25T19:54:40.873Z",
   "providers": [
     {
       "id": "llm7",
       "label": "LLM7.io (free API key required)",
       "status": "ok",
-      "models": 77,
+      "models": 80,
       "chat": null,
       "note": "llm7 now serves only pro/turbo usage-based models; chat needs a free LLM7_API_KEY. Model listing stays open."
     },
@@ -16,11 +16,10 @@
       "models": 23,
       "chat": {
         "model": "Meta-Llama-3_3-70B-Instruct",
-        "status": 429,
-        "verified": false,
-        "rateLimited": true,
-        "sample": "{\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"ef9df937cd4a1849f3ad004d578b3e79\"",
-        "retriedAfterRateLimit": true
+        "status": 200,
+        "verified": true,
+        "rateLimited": false,
+        "sample": "{\"id\":\"chatcmpl-8b278c10654c564b\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
       }
     },
     {
@@ -33,7 +32,7 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"01a2ad82-856b-74ee-9ee0-6f281cc505fc\",\"object\":\"chat.completion\",\"created\":17982073"
+        "sample": "{\"id\":\"01a2aec5-1d5c-727c-aad4-1008edd6fc82\",\"object\":\"chat.completion\",\"created\":17982284"
       }
     },
     {
@@ -2879,7 +2878,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 248
+      "rank": 249
     },
     {
       "id": "llm7/kimi-k3.1-pro",
@@ -2891,7 +2890,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 249
+      "rank": 250
     },
     {
       "id": "llm7/mimo-v2.6-flash",
@@ -2903,7 +2902,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 250
+      "rank": 252
     },
     {
       "id": "llm7/mimo-v2.6-pro",
@@ -2915,7 +2914,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 251
+      "rank": 253
     },
     {
       "id": "llm7/minimax-m3",
@@ -2927,7 +2926,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 252
+      "rank": 255
     },
     {
       "id": "llm7/minimax-m3.1-flash",
@@ -2939,7 +2938,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 253
+      "rank": 256
     },
     {
       "id": "llm7/Qwen3.8-Flash",
@@ -2951,7 +2950,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 254
+      "rank": 257
     },
     {
       "id": "llm7/XiaomiMiMo/MiMo-V2.6-Flash",
@@ -2963,7 +2962,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 259
+      "rank": 262
     },
     {
       "id": "llm7/XiaomiMiMo/MiMo-V2.6-Pro",
@@ -2975,7 +2974,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 260
+      "rank": 263
     }
   ]
 }
