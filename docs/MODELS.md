@@ -5,7 +5,7 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2026-12-29T03:44:02.225Z · **Providers:** 4 · **Models:** 230
+**Checked:** 2026-12-29T12:41:16.823Z · **Providers:** 4 · **Models:** 230
 
 ## Category summary
 
