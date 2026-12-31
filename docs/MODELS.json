@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30T23:41:16.603Z",
+  "checkedAt": "2026-12-31T06:35:57.571Z",
   "providers": [
     {
       "id": "llm7",
@@ -16,10 +16,11 @@
       "models": 23,
       "chat": {
         "model": "Meta-Llama-3_3-70B-Instruct",
-        "status": 200,
-        "verified": true,
-        "rateLimited": false,
-        "sample": "{\"id\":\"chatcmpl-861a31b52657ded7\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
+        "status": 429,
+        "verified": false,
+        "rateLimited": true,
+        "sample": "{\n  \"message\":\"API rate limit exceeded\",\n  \"request_id\":\"5b35f26c585d2d0d8b27cd66543e0a47\"",
+        "retriedAfterRateLimit": true
       }
     },
     {
@@ -32,7 +33,7 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"01a2c954-60c7-767a-9243-fc06c917644d\",\"object\":\"chat.completion\",\"created\":17986740"
+        "sample": "{\"id\":\"01a2cad0-5620-71ed-907c-cb61b0ab3409\",\"object\":\"chat.completion\",\"created\":17986989"
       }
     },
     {
