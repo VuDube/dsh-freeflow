@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2027-01-01T11:15:04.524Z",
+  "checkedAt": "2027-01-01T18:55:00.936Z",
   "providers": [
     {
       "id": "llm7",
@@ -19,20 +19,20 @@
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"chatcmpl-af052273cbe26c13\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
+        "sample": "{\"id\":\"chatcmpl-ac041db3b225eb35\",\"choices\":[{\"index\":0,\"message\":{\"role\":\"assistant\",\"con"
       }
     },
     {
       "id": "kilo",
       "label": "Kilo Gateway (keyless free pool, 200 req/hr)",
       "status": "ok",
-      "models": 14,
+      "models": 15,
       "chat": {
         "model": "kilo-auto/free",
         "status": 200,
         "verified": true,
         "rateLimited": false,
-        "sample": "{\"id\":\"01a2d0f5-ec3d-71b3-9d5e-fef3077c0157\",\"object\":\"chat.completion\",\"created\":17988021"
+        "sample": "{\"id\":\"01a2d29a-fef2-733a-82f6-68b2861360db\",\"object\":\"chat.completion\",\"created\":17988297"
       }
     },
     {
@@ -43,12 +43,12 @@
       "chat": null
     }
   ],
-  "total": 225,
+  "total": 226,
   "categories": {
     "chat": 119,
     "fast": 60,
     "reasoning": 16,
-    "large": 14,
+    "large": 15,
     "vision": 8,
     "small": 5,
     "coder": 3
@@ -2311,6 +2311,19 @@
       "rank": 197
     },
     {
+      "id": "kilo/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "upstream_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "provider": "kilo",
+      "tier": "keyless",
+      "category": "large",
+      "score": 1,
+      "reasons": [
+        "provider unavailable",
+        "zero-credential tier"
+      ],
+      "rank": 198
+    },
+    {
       "id": "kilo/nvidia/nemotron-3.5-super-vl:free",
       "upstream_model": "nvidia/nemotron-3.5-super-vl:free",
       "provider": "kilo",
@@ -2321,7 +2334,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 198
+      "rank": 199
     },
     {
       "id": "kilo/upstage/solar-mini-4-5-free",
@@ -2334,7 +2347,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 199
+      "rank": 200
     },
     {
       "id": "llm7/anthropic/claude-opus-4-6",
@@ -2346,7 +2359,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 200
+      "rank": 201
     },
     {
       "id": "llm7/anthropic/claude-opus-4-7",
@@ -2358,7 +2371,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 201
+      "rank": 202
     },
     {
       "id": "llm7/anthropic/claude-opus-4-8",
@@ -2370,7 +2383,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 202
+      "rank": 203
     },
     {
       "id": "llm7/claude-opus-4-6",
@@ -2382,7 +2395,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 203
+      "rank": 204
     },
     {
       "id": "llm7/claude-opus-4-8",
@@ -2394,7 +2407,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 204
+      "rank": 205
     },
     {
       "id": "llm7/claude-opus-5",
@@ -2406,7 +2419,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 205
+      "rank": 206
     },
     {
       "id": "llm7/claude-opus-5-5",
@@ -2418,7 +2431,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 206
+      "rank": 207
     },
     {
       "id": "llm7/claude-opus-5.5",
@@ -2430,7 +2443,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 207
+      "rank": 208
     },
     {
       "id": "llm7/kimi-k2.7-code",
@@ -2442,7 +2455,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 208
+      "rank": 209
     },
     {
       "id": "ovhcloud/clef-flash",
@@ -2455,7 +2468,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 209
+      "rank": 210
     },
     {
       "id": "ovhcloud/DeepSeek-V4.1-Flash-1017",
@@ -2468,7 +2481,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 210
+      "rank": 211
     },
     {
       "id": "ovhcloud/gpt-oss-120b",
@@ -2481,7 +2494,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 211
+      "rank": 212
     },
     {
       "id": "ovhcloud/Meta-Llama-3_3-70B-Instruct",
@@ -2494,7 +2507,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 212
+      "rank": 213
     },
     {
       "id": "ovhcloud/Mistral-Small-3.2-24B-Instruct-2506",
@@ -2507,7 +2520,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 213
+      "rank": 214
     },
     {
       "id": "ovhcloud/nemotron3-nano-30b",
@@ -2520,7 +2533,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 214
+      "rank": 215
     },
     {
       "id": "ovhcloud/nemotron3-omni-30b",
@@ -2533,7 +2546,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 215
+      "rank": 216
     },
     {
       "id": "ovhcloud/Olala-v1.0-mini-7A1B",
@@ -2546,7 +2559,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 216
+      "rank": 217
     },
     {
       "id": "ovhcloud/Qwen2.5-VL-72B-Instruct",
@@ -2559,7 +2572,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 217
+      "rank": 218
     },
     {
       "id": "ovhcloud/qwen3-vl-30b-a3b",
@@ -2572,7 +2585,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 218
+      "rank": 219
     },
     {
       "id": "ovhcloud/Qwen3.5-397B-A17B",
@@ -2585,7 +2598,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 219
+      "rank": 220
     },
     {
       "id": "ovhcloud/Qwen3.5-9B",
@@ -2598,7 +2611,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 220
+      "rank": 221
     },
     {
       "id": "ovhcloud/Qwen3Guard-Gen-0.6B",
@@ -2611,7 +2624,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 221
+      "rank": 222
     },
     {
       "id": "ovhcloud/Qwen3Guard-Gen-8B",
@@ -2624,7 +2637,7 @@
         "provider unavailable",
         "zero-credential tier"
       ],
-      "rank": 222
+      "rank": 223
     },
     {
       "id": "llm7/chroma-v.46-flash",
@@ -2636,7 +2649,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 223
+      "rank": 224
     },
     {
       "id": "llm7/deepseek-v4-flash:0731",
@@ -2648,7 +2661,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 224
+      "rank": 225
     },
     {
       "id": "llm7/deepseek-v4.1-flash",
@@ -2660,7 +2673,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 225
+      "rank": 226
     },
     {
       "id": "llm7/deepseek-v4.1-flash-1017",
@@ -2672,7 +2685,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 226
+      "rank": 227
     },
     {
       "id": "llm7/deepseek-v4.1-flash-uncensored",
@@ -2684,7 +2697,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 227
+      "rank": 228
     },
     {
       "id": "llm7/gemini-3-flash",
@@ -2696,7 +2709,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 228
+      "rank": 229
     },
     {
       "id": "llm7/gemini-3.1-pro",
@@ -2708,7 +2721,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 231
+      "rank": 232
     },
     {
       "id": "llm7/gemini-3.6-flash",
@@ -2720,7 +2733,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 232
+      "rank": 233
     },
     {
       "id": "llm7/gemini-3.6-flash-high",
@@ -2732,7 +2745,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 233
+      "rank": 234
     },
     {
       "id": "llm7/gemini-3.8-flash",
@@ -2744,7 +2757,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 234
+      "rank": 235
     },
     {
       "id": "llm7/gemini-4-carbon",
@@ -2756,7 +2769,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 235
+      "rank": 236
     },
     {
       "id": "llm7/gemini-4-hydrogen",
@@ -2768,7 +2781,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 236
+      "rank": 237
     },
     {
       "id": "llm7/gemini-4-neon",
@@ -2780,7 +2793,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 237
+      "rank": 238
     },
     {
       "id": "llm7/gemini-nano-banana-2.1",
@@ -2792,7 +2805,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 238
+      "rank": 239
     },
     {
       "id": "llm7/glm-5.3-flash",
@@ -2804,7 +2817,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 239
+      "rank": 240
     },
     {
       "id": "llm7/gpt-oss:120b",
@@ -2816,7 +2829,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 244
+      "rank": 245
     },
     {
       "id": "llm7/kimi-k3.1-pro",
@@ -2828,7 +2841,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 245
+      "rank": 246
     },
     {
       "id": "llm7/mimo-v2.6-flash",
@@ -2840,7 +2853,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 246
+      "rank": 247
     },
     {
       "id": "llm7/mimo-v2.6-pro",
@@ -2852,7 +2865,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 247
+      "rank": 248
     },
     {
       "id": "llm7/minimax-m3",
@@ -2864,7 +2877,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 248
+      "rank": 249
     },
     {
       "id": "llm7/minimax-m3.1-flash",
@@ -2876,7 +2889,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 249
+      "rank": 250
     },
     {
       "id": "llm7/Qwen3.8-Flash",
@@ -2888,7 +2901,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 250
+      "rank": 251
     },
     {
       "id": "llm7/XiaomiMiMo/MiMo-V2.6-Flash",
@@ -2900,7 +2913,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 255
+      "rank": 256
     },
     {
       "id": "llm7/XiaomiMiMo/MiMo-V2.6-Pro",
@@ -2912,7 +2925,7 @@
       "reasons": [
         "provider unavailable"
       ],
-      "rank": 256
+      "rank": 257
     }
   ]
 }

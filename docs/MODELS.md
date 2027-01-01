@@ -5,7 +5,7 @@
 > its `GET /v1/models` verifies upstream liveness in real time. This file is the
 > auditable evidence trail of what was actually available and answering.
 
-**Checked:** 2027-01-01T11:15:04.524Z · **Providers:** 4 · **Models:** 225
+**Checked:** 2027-01-01T18:55:00.936Z · **Providers:** 4 · **Models:** 226
 
 ## Category summary
 
@@ -14,7 +14,7 @@
 | chat | 119 |
 | fast | 60 |
 | reasoning | 16 |
-| large | 14 |
+| large | 15 |
 | vision | 8 |
 | small | 5 |
 | coder | 3 |
@@ -25,7 +25,7 @@
 |---|---|---|---|
 | llm7 | ok | 75 | skipped |
 | ovhcloud | ok | 23 | ✅ `Meta-Llama-3_3-70B-Instruct` |
-| kilo | ok | 14 | ✅ `kilo-auto/free` |
+| kilo | ok | 15 | ✅ `kilo-auto/free` |
 | anonymous | ok | 144 | skipped |
 
 > **llm7:** llm7 now serves only pro/turbo usage-based models; chat needs a free LLM7_API_KEY. Model listing stays open.
@@ -210,30 +210,30 @@
 | 188 | `anonymous/qwen3.8-omni-flash` | anonymous | keyless | vision |
 | 189 | `anonymous/seedance-2.5-flash` | anonymous | keyless | fast |
 | 197 | `kilo/liquid/lfm-3-1.7b:free` | kilo | keyless | small |
-| 198 | `kilo/nvidia/nemotron-3.5-super-vl:free` | kilo | keyless | vision |
-| 199 | `kilo/upstage/solar-mini-4-5-free` | kilo | keyless | fast |
-| 200 | `llm7/anthropic/claude-opus-4-6` | llm7 | usage-based | reasoning |
-| 201 | `llm7/anthropic/claude-opus-4-7` | llm7 | usage-based | reasoning |
-| 202 | `llm7/anthropic/claude-opus-4-8` | llm7 | usage-based | reasoning |
-| 203 | `llm7/claude-opus-4-6` | llm7 | usage-based | reasoning |
-| 204 | `llm7/claude-opus-4-8` | llm7 | usage-based | reasoning |
-| 205 | `llm7/claude-opus-5` | llm7 | usage-based | reasoning |
-| 206 | `llm7/claude-opus-5-5` | llm7 | usage-based | reasoning |
-| 207 | `llm7/claude-opus-5.5` | llm7 | usage-based | reasoning |
-| 208 | `llm7/kimi-k2.7-code` | llm7 | usage-based | coder |
-| 209 | `ovhcloud/clef-flash` | ovhcloud | keyless | fast |
-| 210 | `ovhcloud/DeepSeek-V4.1-Flash-1017` | ovhcloud | keyless | fast |
-| 211 | `ovhcloud/gpt-oss-120b` | ovhcloud | keyless | large |
-| 212 | `ovhcloud/Meta-Llama-3_3-70B-Instruct` | ovhcloud | keyless | large |
-| 213 | `ovhcloud/Mistral-Small-3.2-24B-Instruct-2506` | ovhcloud | keyless | fast |
-| 214 | `ovhcloud/nemotron3-nano-30b` | ovhcloud | keyless | fast |
-| 215 | `ovhcloud/nemotron3-omni-30b` | ovhcloud | keyless | vision |
-| 216 | `ovhcloud/Olala-v1.0-mini-7A1B` | ovhcloud | keyless | small |
-| 217 | `ovhcloud/Qwen2.5-VL-72B-Instruct` | ovhcloud | keyless | vision |
-| 218 | `ovhcloud/qwen3-vl-30b-a3b` | ovhcloud | keyless | vision |
-| 219 | `ovhcloud/Qwen3.5-397B-A17B` | ovhcloud | keyless | large |
-| 220 | `ovhcloud/Qwen3.5-9B` | ovhcloud | keyless | small |
-| 221 | `ovhcloud/Qwen3Guard-Gen-0.6B` | ovhcloud | keyless | small |
+| 198 | `kilo/nvidia/nemotron-3-ultra-550b-a55b:free` | kilo | keyless | large |
+| 199 | `kilo/nvidia/nemotron-3.5-super-vl:free` | kilo | keyless | vision |
+| 200 | `kilo/upstage/solar-mini-4-5-free` | kilo | keyless | fast |
+| 201 | `llm7/anthropic/claude-opus-4-6` | llm7 | usage-based | reasoning |
+| 202 | `llm7/anthropic/claude-opus-4-7` | llm7 | usage-based | reasoning |
+| 203 | `llm7/anthropic/claude-opus-4-8` | llm7 | usage-based | reasoning |
+| 204 | `llm7/claude-opus-4-6` | llm7 | usage-based | reasoning |
+| 205 | `llm7/claude-opus-4-8` | llm7 | usage-based | reasoning |
+| 206 | `llm7/claude-opus-5` | llm7 | usage-based | reasoning |
+| 207 | `llm7/claude-opus-5-5` | llm7 | usage-based | reasoning |
+| 208 | `llm7/claude-opus-5.5` | llm7 | usage-based | reasoning |
+| 209 | `llm7/kimi-k2.7-code` | llm7 | usage-based | coder |
+| 210 | `ovhcloud/clef-flash` | ovhcloud | keyless | fast |
+| 211 | `ovhcloud/DeepSeek-V4.1-Flash-1017` | ovhcloud | keyless | fast |
+| 212 | `ovhcloud/gpt-oss-120b` | ovhcloud | keyless | large |
+| 213 | `ovhcloud/Meta-Llama-3_3-70B-Instruct` | ovhcloud | keyless | large |
+| 214 | `ovhcloud/Mistral-Small-3.2-24B-Instruct-2506` | ovhcloud | keyless | fast |
+| 215 | `ovhcloud/nemotron3-nano-30b` | ovhcloud | keyless | fast |
+| 216 | `ovhcloud/nemotron3-omni-30b` | ovhcloud | keyless | vision |
+| 217 | `ovhcloud/Olala-v1.0-mini-7A1B` | ovhcloud | keyless | small |
+| 218 | `ovhcloud/Qwen2.5-VL-72B-Instruct` | ovhcloud | keyless | vision |
+| 219 | `ovhcloud/qwen3-vl-30b-a3b` | ovhcloud | keyless | vision |
+| 220 | `ovhcloud/Qwen3.5-397B-A17B` | ovhcloud | keyless | large |
+| 221 | `ovhcloud/Qwen3.5-9B` | ovhcloud | keyless | small |
 
-...plus 25 more — full list in [MODELS.json](MODELS.json)
+...plus 26 more — full list in [MODELS.json](MODELS.json)
 
